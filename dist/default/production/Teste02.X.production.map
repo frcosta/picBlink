@@ -1,0 +1,101 @@
+Microchip MPLAB XC8 PIC(R) Assembler V3.10
+
+Linker command line:
+
+-W-3 --edf=/opt/microchip/xc8/v3.10/pic/dat/20250813170317_en.msgs -cs \
+  -h+dist/default/production/Teste02.X.production.sym \
+  --cmf=dist/default/production/Teste02.X.production.cmf -z -Q12F675 \
+  -o/tmp/xcXmFheim/driver_tmp_3.o -presetVect=0 --fixupoverflow=error \
+  -ver=XC8 PIC(R) Assembler --fixupoverflow=lstwarn \
+  -Mdist/default/production/Teste02.X.production.map -E1 -ACODE=00h-03FFh \
+  -ASTRCODE=00h-03FFh -ASTRING=00h-0FFhx4 -ACONST=00h-0FFhx4 \
+  -AENTRY=00h-0FFhx4 -ABANK0=020h-05Dh -ARAM=020h-05Dh -AABS1=020h-05Fh \
+  -ACOMMON=05Eh-05Fh -ASFR0=00h-01Fh -ASFR1=080h-0DDh \
+  -ACONFIG=02007h-02007h -DCONFIG=2 -AIDLOC=02000h-02003h -DIDLOC=2 \
+  -AEEDATA=00h-07Fh/02100h -DEEDATA=2 -DCODE=2 -DSTRCODE=2 -DSTRING=2 \
+  -DCONST=2 -DENTRY=2 build/default/production/file02.o 
+
+Object code version is 3.11
+
+Machine type is 12F675
+
+
+
+                Name                               Link     Load   Length Selector   Space Scale
+build/default/production/file02.o
+                config                             2007     2007        1        0       4
+                resetVect                             0        0        1        0       0
+                code                                3D5      3D5       2B      7AA       0
+
+TOTAL           Name                               Link     Load   Length     Space
+        CLASS   CODE           
+                resetVect                             0        0        1         0
+                code                                3D5      3D5       2B         0
+
+        CLASS   STRCODE        
+
+        CLASS   STRING         
+
+        CLASS   CONST          
+
+        CLASS   ENTRY          
+
+        CLASS   BANK0          
+
+        CLASS   RAM            
+
+        CLASS   ABS1           
+
+        CLASS   COMMON         
+
+        CLASS   SFR0           
+
+        CLASS   SFR1           
+
+        CLASS   CONFIG         
+                config                             2007     2007        1         4
+
+        CLASS   IDLOC          
+
+        CLASS   EEDATA         
+
+
+
+SEGMENTS        Name                           Load    Length   Top    Selector   Space  Class     Delta
+
+                code                           0003D5  00002B  000400       7AA       0  CODE        2
+                resetVect                      000000  000001  000001         0       0  CODE        2
+
+
+UNUSED ADDRESS RANGES
+
+        Name                Unused          Largest block    Delta
+        BANK0            0020-005D             3E           1
+        CODE             0001-03D4            3D4           2
+        COMMON           005E-005F              2           1
+        CONST            0001-03D4            100           2
+        EEDATA           2100-217F             80           2
+        ENTRY            0001-03D4            100           2
+        IDLOC            2000-2003              4           2
+        RAM              0020-005D             3E           1
+        SFR0             0002-001F             1E           1
+        SFR1             0080-00DD             5E           1
+        STRCODE          0001-03D4            3D4           2
+        STRING           0001-03D4            100           2
+
+                                  Symbol Table
+
+__H__absolute__ __absolute__ 0000  __Hcode         code         0002
+__Hconfig       config       2008  __Hdata         data         0002
+__Hedata        edata        0002  __HresetVect    resetVect    0001
+__Hspace_0      (abs)        0400  __Hspace_1      (abs)        0000
+__Hspace_3      (abs)        0000  __Hspace_4      (abs)        400F
+__Hudata        udata        0002  __Hudata_bank0  udata_bank0  0002
+__L__absolute__ __absolute__ 0000  __Lcode         code         0002
+__Lconfig       config       0000  __Ldata         data         0002
+__Ledata        edata        0002  __LresetVect    resetVect    0000
+__Lspace_0      (abs)        0000  __Lspace_1      (abs)        0000
+__Lspace_3      (abs)        0000  __Lspace_4      (abs)        0000
+__Ludata        udata        0002  __Ludata_bank0  udata_bank0  0002
+__S0            (abs)        0400  __S1            (abs)        0000
+__S3            (abs)        0000  
